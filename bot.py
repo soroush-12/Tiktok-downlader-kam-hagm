@@ -37,7 +37,7 @@ MAX_UPLOAD_MB = 45
 POLL_TIMEOUT = 25
 CHANNEL_ID = "@gallery_tiktok"
 JOIN_CHANNEL = "@toktok_downloader"
-JOIN_CHANNEL_URL = "https://t.me/toktok_downloader"
+JOIN_CHANNEL_URL = "https://ble.ir/toktok_downloader"
 DOWNLOAD_DIR = Path("tiktok_downloads")
 DOWNLOAD_DIR.mkdir(parents=True, exist_ok=True)
 
