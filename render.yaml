@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: bale-tiktok-downloader
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /healthz
+    autoDeployTrigger: commit
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: AUDD_API_TOKEN
+        sync: false
