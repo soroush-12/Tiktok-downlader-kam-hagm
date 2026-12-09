@@ -1,6 +1,0 @@
-__pycache__/
-*.py[cod]
-.env
-.venv/
-tiktok_downloads/
-*.log
