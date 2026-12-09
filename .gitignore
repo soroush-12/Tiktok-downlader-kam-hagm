@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+tiktok_downloads/
+bot_private_data.json
+*.log

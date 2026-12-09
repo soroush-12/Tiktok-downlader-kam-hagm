@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: bale-tiktok-downloader-kam-hagm
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    healthCheckPath: /healthz
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: OWNER_ID
+        sync: false
+      - key: CHANNEL_ID
+        value: "@gallery_tiktok"
+      - key: JOIN_CHANNEL
+        value: "@KhabarinoNews"
+      - key: JOIN_CHANNEL_URL
+        value: "https://ble.ir/KhabarinoNews"
