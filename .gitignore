@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+tiktok_downloads/
+bot_private_data.json
+bot_private_data.tmp
+*.log
